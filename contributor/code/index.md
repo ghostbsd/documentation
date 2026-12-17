@@ -36,3 +36,4 @@ Automation and system configuration:
 - [Shell Scripting Guide](shell-guide) – Build tools and configuration scripts
 - [Testing and QA](testing) – How to test your changes
 - [Code Standards](standards) – Coding style and best practices
+- [AI-Assisted Contribution Policy](../getting-started/ai-contribution-policy) – Rules for contributions made with AI tools
