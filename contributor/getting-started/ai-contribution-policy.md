@@ -17,12 +17,12 @@ The same rules apply whether a person or a tool wrote the change. What matters i
 
 ## 2. You Are Responsible
 * You are the author of what you submit and answer for every line of it.
-* Build and test the change on GhostBSD before opening a pull request. For ports, run `poudriere testport`.
+* Build and test the change on GhostBSD before opening a pull request. For ports, run `poudriere testport -j <jail> -p <ports-tree> <category/port>`. For documentation, build the docs locally.
 * Be able to explain the change and answer review questions.
 * Avoid big pull requests. Split a large change into small ones that a reviewer can read in one sitting.
 * Check that AI-written documentation matches how GhostBSD actually behaves, with no invented commands, options, or menus.
 * Do not paste private keys, passwords, or unpublished security details into an AI tool.
-* Reproduce a bug or security issue found with AI on GhostBSD before you report it.
+* Reproduce a bug found with AI on GhostBSD before you report it. If you can't safely reproduce a security issue, report it privately to the maintainers and say so.
 * Make sure the code can be released under the repository's BSD license. For ports, patches to the ported software follow that software's own license. AI tools can reproduce code from other projects whose license does not allow that.
 
 ## 3. Disclosure
