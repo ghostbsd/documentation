@@ -2,6 +2,17 @@
 
 Welcome to code contribution for GhostBSD! Whether you're interested in Python applications, C system tools, or shell scripts, this section will help you get set up and contributing.
 
+```{toctree}
+:hidden:
+
+development-setup
+python-guide
+c-guide
+shell-guide
+testing
+standards
+```
+
 ## What We Build
 
 GhostBSD development spans several areas:
@@ -36,4 +47,4 @@ Automation and system configuration:
 - [Shell Scripting Guide](shell-guide) – Build tools and configuration scripts
 - [Testing and QA](testing) – How to test your changes
 - [Code Standards](standards) – Coding style and best practices
-- [AI-Assisted Contribution Policy](../getting-started/ai-contribution-policy) – Rules for contributions made with AI tools
+- [AI-Assisted Contribution Policy](../process/ai-contribution-policy) – Rules for contributions made with AI tools

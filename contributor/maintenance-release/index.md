@@ -2,6 +2,15 @@
 
 Welcome to the GhostBSD maintenance and release contribution documentation! This section covers the overall maintenance of GhostBSD including ports, packages, OS source code (src), release process, versioning, and other related topics.
 
+```{toctree}
+:hidden:
+
+maintaining-ports-tree
+maintaining-src-tree
+package-process
+versioning-guide
+```
+
 ## Ports and Packages
 
 - [Package Management Process](package-process.md) - Understanding GhostBSD's three-tier package repository system

@@ -2,6 +2,12 @@
 
 Help make GhostBSD accessible to users worldwide by contributing translations for our Python tools and applications.
 
+```{toctree}
+:hidden:
+
+translate-python
+```
+
 ## What Can Be Translated
 
 GhostBSD has several Python-based tools that need translation:
