@@ -64,6 +64,8 @@ information that might be useful.
 ### 5.3. Examples
 * Good: Fix issue #123: Correct memory leak in network module
 * Bad: Fixed stuff
+### 5.4. AI-Assisted Commits
+For commits that contain AI-written code, we encourage an `Assisted-by:` trailer naming the tool and model. See the [AI-Assisted Contribution Policy](ai-contribution-policy).
 
 ## 6. Working With Pull Requests
 ### 6.1. Creating a Pull Request

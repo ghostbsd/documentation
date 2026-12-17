@@ -31,6 +31,7 @@ For the best contribution experience, run the latest stable GhostBSD. Download f
 
 - **[Contributors Guide](ghostbsd-contributors-guide)** – Essential information for all contributors
 - **[Contributor Levels](contributor-levels)** – Understanding project roles from New Contributors to Project Leader
+- **[AI-Assisted Contribution Policy](ai-contribution-policy)** – Rules for contributions made with AI tools
 
 ## Ready to Jump In?
 
