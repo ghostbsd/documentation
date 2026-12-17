@@ -1,5 +1,4 @@
-GhostBSD AI-Assisted Contribution Policy
-========================================
+# GhostBSD AI-Assisted Contribution Policy
 
 ## 1. AI Tools Are Welcome
 GhostBSD accepts contributions made with AI tools such as Claude Code, GitHub Copilot, Cursor, or ChatGPT. The project uses them too: maintainers write code with them, and [Sourcery](https://sourcery.ai/) reviews pull requests.

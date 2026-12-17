@@ -4,7 +4,7 @@ This guide will help you set up your development machine for contributing code t
 
 ## Prerequisites
 
-Before setting up your development environment, make sure you've covered the [general contributor requirements](../getting-started/index#requirements-for-all-contributors) including Git, GitHub account, and preferably running GhostBSD.
+Before setting up your development environment, make sure you've covered the [general contributor requirements](../index.md#requirements-for-all-contributors) including Git, GitHub account, and preferably running GhostBSD.
 
 ## Technologies We Use
 Here’s a quick rundown of the tools and languages you’ll encounter in GhostBSD development.

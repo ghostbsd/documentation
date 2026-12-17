@@ -1,5 +1,4 @@
-GhostBSD Contributor's Guide
-============================
+# GhostBSD Contributor's Guide
 
 ## 1. Introduction
 Welcome to the GhostBSD Contributor’s Guide. This guide outlines the responsibilities, workflows, and best practices for contributors, helping maintain the quality and consistency of the GhostBSD project. Being a committer allows you to directly contribute to the project’s growth and collaborate with a dedicated community.

@@ -1,5 +1,4 @@
-GhostBSD Contributor Levels
-===========================
+# GhostBSD Contributor Levels
 
 ## 1. New Contributors
 **Description:** New members who are actively contributing to the project.

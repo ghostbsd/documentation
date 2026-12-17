@@ -29,7 +29,7 @@ user/FAQ
 :hidden:
 
 contributor/index
-contributor/getting-started/index
+contributor/process/index
 contributor/code/index
 contributor/maintenance-release/index
 contributor/documentation/index

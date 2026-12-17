@@ -53,7 +53,7 @@ Development   Community   Production
 
 ## Package Repository Configuration
 
-#### Stable (Default for Users)
+### Stable (Default for Users)
 ```
 GhostBSD: {
   url: "https://pkg.ghostbsd.org/stable/${ABI}/latest",
@@ -70,7 +70,7 @@ GhostBSD-base: {
 }
 ```
 
-#### Testing (For Contributors and Community Testers)
+### Testing (For Contributors and Community Testers)
 ```
 GhostBSD: {
   url: "https://pkg.ghostbsd.org/testing/${ABI}/latest",
@@ -87,7 +87,7 @@ GhostBSD-base: {
 }
 ```
 
-#### Unstable (For Developers)
+### Unstable (For Developers)
 ```
 GhostBSD: {
   url: "https://pkg.ghostbsd.org/unstable/${ABI}/latest",

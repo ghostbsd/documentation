@@ -6,7 +6,7 @@ Writing documentation is a great way to start improving GhostBSD user experience
 
 ## Prerequisites
 
-Before contributing to documentation, make sure you've covered the [general contributor requirements](../getting-started/index#requirements-for-all-contributors) including Git, GitHub account, and familiarity with basic version control concepts.
+Before contributing to documentation, make sure you've covered the [general contributor requirements](../index.md#requirements-for-all-contributors) including Git, GitHub account, and familiarity with basic version control concepts.
 
 ## Communicating with the team
 
