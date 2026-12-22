@@ -165,6 +165,6 @@ These are not decided yet. They will be filled in once the project settles them.
 
 - **When each number goes up**: which changes raise `MAJOR` and `MINOR`, and whether `PATCH` goes back to `0` when `MINOR` goes up.
 - **FreeBSD patch updates**: whether a FreeBSD patch level change alone (for example `p8` to `p9`) also raises `PATCH`.
-- **`releng/15.2`**: it carries `27.1.R15.2a1`, while a new major release under this scheme starts at `27.0.0`.
+- **`releng/15.2`**: it carries `27.1.R15.2a1`, while a new major release under this scheme starts at `27.0.0`. `pkg` compares `MINOR` first, so a system on `27.1.R15.2a1` would see `27.0.0.R15.2p0` as older and not upgrade to it.
 - **Stable and Current trains**: which branches will use `S` and `C`. `stable/15` and `main` still carry `26.2-R15.1a1`, in the older dash form.
 - **Release candidates**: how to spell pre-release stages so that `pkg` orders them as intended (see the warning above).
