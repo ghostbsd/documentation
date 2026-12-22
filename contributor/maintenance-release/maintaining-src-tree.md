@@ -156,7 +156,7 @@ git merge freebsd/releng/14.2
 2. **Update GhostBSD version**:
 ```shell
 # Update sys/conf/package-version to reflect new patch level
-# Example: 25.01.R14.2p0 → 25.01.R14.2p1
+# Example: MAJOR.MINOR.PATCH.R14.2p0 → MAJOR.MINOR.PATCH.R14.2p1
 # See the [GhostBSD Versioning Guide](versioning-guide.md) for version format details
 ```
 
