@@ -33,7 +33,7 @@ A new major release starts at `MAJOR.0.0`, for example `27.0.0.R15.2p0`.
 
 ### Pre-release Builds
 
-Before a FreeBSD release is final, the patch level is replaced by the pre-release stage, as on `releng/15.2` today (`27.1.R15.2a1`). Update Station accepts `a`, `b`, `rc` and `p` in that position. See [How pkg Orders Versions](#how-pkg-orders-versions) before using `rc`.
+Before a FreeBSD release is final, the patch level is replaced by the pre-release stage, as on `releng/15.2` today (`27.1.R15.2a1`). The stages are `a` (alpha) and `b` (beta).
 
 ### Use a Dot Before the Train Letter
 
@@ -104,10 +104,6 @@ Check these when the format changes:
 
 `a` (alpha) < `b` (beta) < `p` (patch), so `27.0.0.R15.2a1` < `27.0.0.R15.2b1` < `27.0.0.R15.2p0`.
 
-```{warning}
-`rc` does not sort between `b` and `p`. `pkg` splits `2rc1` into `2` and `rc1`, so `27.0.0.R15.2rc1` sorts below `27.0.0.R15.2a1` and `27.0.0.R15.2b1`. Writing it as `15.2.rc1` sorts below `a1` too. A system on a beta build would not see the release candidate as an upgrade.
-```
-
 ---
 
 ## Checking the GhostBSD Version
@@ -167,4 +163,3 @@ These are not decided yet. They will be filled in once the project settles them.
 - **FreeBSD patch updates**: whether a FreeBSD patch level change alone (for example `p8` to `p9`) also raises `PATCH`.
 - **`releng/15.2`**: it carries `27.1.R15.2a1`, while a new major release under this scheme starts at `27.0.0`. `pkg` compares `MINOR` first, so a system on `27.1.R15.2a1` would see `27.0.0.R15.2p0` as older and not upgrade to it.
 - **Stable and Current trains**: which branches will use `S` and `C`. `stable/15` and `main` still carry `26.2-R15.1a1`, in the older dash form.
-- **Release candidates**: how to spell pre-release stages so that `pkg` orders them as intended (see the warning above).
